@@ -1,0 +1,182 @@
+A,B,support,confidence,lift
+Apples,Bread,0.225,0.6923076923076923,1.3846153846153846
+Apples + Bread,Milk,0.15,0.6666666666666666,2.051282051282051
+Apples + Milk,Bread,0.15,0.8571428571428571,1.7142857142857142
+Bread,Butter,0.35,0.7,2.0
+Bread,Cookies,0.35,0.7,1.0
+Bread,Cookies + Tea,0.35,0.7,1.0
+Bread,Tea,0.4,0.8,1.0
+Bread + Butter,Cookies,0.225,0.6428571428571429,0.9183673469387756
+Bread + Butter,Cookies + Tea,0.225,0.6428571428571429,0.9183673469387756
+Bread + Butter,Tea,0.275,0.7857142857142857,0.9821428571428571
+Bread + Butter + Cookies,Tea,0.225,1.0,1.25
+Bread + Butter + Tea,Cookies,0.225,0.8181818181818182,1.168831168831169
+Bread + Cookies,Butter,0.225,0.6428571428571429,1.8367346938775513
+Bread + Cookies,Butter + Tea,0.225,0.6428571428571429,2.3376623376623376
+Bread + Cookies,Tea,0.35,1.0,1.25
+Bread + Cookies + Eggs,Rice,0.175,1.0,4.0
+Bread + Cookies + Eggs,Rice + Tea,0.175,1.0,5.0
+Bread + Cookies + Eggs,Tea,0.175,1.0,1.25
+Bread + Cookies + Eggs + Rice,Tea,0.175,1.0,1.25
+Bread + Cookies + Eggs + Tea,Rice,0.175,1.0,4.0
+Bread + Cookies + Rice,Eggs,0.175,1.0,5.0
+Bread + Cookies + Rice,Eggs + Tea,0.175,1.0,5.0
+Bread + Cookies + Rice,Tea,0.175,1.0,1.25
+Bread + Cookies + Rice + Tea,Eggs,0.175,1.0,5.0
+Bread + Cookies + Tea,Butter,0.225,0.6428571428571429,1.8367346938775513
+Bread + Eggs,Cookies,0.175,0.875,1.25
+Bread + Eggs,Cookies + Rice,0.175,0.875,5.0
+Bread + Eggs,Cookies + Rice + Tea,0.175,0.875,5.0
+Bread + Eggs,Cookies + Tea,0.175,0.875,1.25
+Bread + Eggs,Rice,0.2,1.0,4.0
+Bread + Eggs,Rice + Tea,0.2,1.0,5.0
+Bread + Eggs,Tea,0.2,1.0,1.25
+Bread + Eggs + Rice,Cookies,0.175,0.875,1.25
+Bread + Eggs + Rice,Cookies + Tea,0.175,0.875,1.25
+Bread + Eggs + Rice,Tea,0.2,1.0,1.25
+Bread + Eggs + Rice + Tea,Cookies,0.175,0.875,1.25
+Bread + Eggs + Tea,Cookies,0.175,0.875,1.25
+Bread + Eggs + Tea,Cookies + Rice,0.175,0.875,5.0
+Bread + Eggs + Tea,Rice,0.2,1.0,4.0
+Bread + Milk,Apples,0.15,1.0,3.0769230769230766
+Bread + Rice,Butter,0.175,0.7,2.0
+Bread + Rice,Cookies,0.175,0.7,1.0
+Bread + Rice,Cookies + Eggs,0.175,0.7,4.0
+Bread + Rice,Cookies + Eggs + Tea,0.175,0.7,4.0
+Bread + Rice,Cookies + Tea,0.175,0.7,1.0
+Bread + Rice,Eggs,0.2,0.8,4.0
+Bread + Rice,Eggs + Tea,0.2,0.8,4.0
+Bread + Rice,Tea,0.2,0.8,1.0
+Bread + Rice + Tea,Cookies,0.175,0.875,1.25
+Bread + Rice + Tea,Cookies + Eggs,0.175,0.875,5.0
+Bread + Rice + Tea,Eggs,0.2,1.0,5.0
+Bread + Tea,Butter,0.275,0.6875,1.9642857142857144
+Bread + Tea,Cookies,0.35,0.875,1.25
+Butter,Bread,0.35,1.0,2.0
+Butter,Bread + Cookies,0.225,0.6428571428571429,1.8367346938775513
+Butter,Bread + Cookies + Tea,0.225,0.6428571428571429,1.8367346938775513
+Butter,Bread + Tea,0.275,0.7857142857142857,1.9642857142857142
+Butter,Cookies,0.225,0.6428571428571429,0.9183673469387756
+Butter,Cookies + Tea,0.225,0.6428571428571429,0.9183673469387756
+Butter,Tea,0.275,0.7857142857142857,0.9821428571428571
+Butter + Cookies,Bread,0.225,1.0,2.0
+Butter + Cookies,Bread + Tea,0.225,1.0,2.5
+Butter + Cookies,Tea,0.225,1.0,1.25
+Butter + Cookies + Tea,Bread,0.225,1.0,2.0
+Butter + Rice,Bread,0.175,1.0,2.0
+Butter + Tea,Bread,0.275,1.0,2.0
+Butter + Tea,Bread + Cookies,0.225,0.8181818181818182,2.337662337662338
+Butter + Tea,Cookies,0.225,0.8181818181818182,1.168831168831169
+Coffee,Cookies,0.175,0.7,1.0
+Coffee,Cookies + Milk,0.175,0.7,2.8
+Coffee,Cookies + Milk + Tea,0.175,0.7,2.8
+Coffee,Cookies + Tea,0.175,0.7,1.0
+Coffee,Milk,0.25,1.0,3.0769230769230766
+Coffee,Milk + Tea,0.2,0.8,2.909090909090909
+Coffee,Tea,0.2,0.8,1.0
+Coffee + Cookies,Milk,0.175,1.0,3.0769230769230766
+Coffee + Cookies,Milk + Tea,0.175,1.0,3.6363636363636362
+Coffee + Cookies,Tea,0.175,1.0,1.25
+Coffee + Cookies + Milk,Tea,0.175,1.0,1.25
+Coffee + Cookies + Tea,Milk,0.175,1.0,3.0769230769230766
+Coffee + Milk,Cookies,0.175,0.7,1.0
+Coffee + Milk,Cookies + Tea,0.175,0.7,1.0
+Coffee + Milk,Tea,0.2,0.8,1.0
+Coffee + Milk + Tea,Cookies,0.175,0.875,1.25
+Coffee + Tea,Cookies,0.175,0.875,1.25
+Coffee + Tea,Cookies + Milk,0.175,0.875,3.5
+Coffee + Tea,Milk,0.2,1.0,3.0769230769230766
+Cookies,Tea,0.7,1.0,1.25
+Cookies + Eggs,Bread,0.175,1.0,2.0
+Cookies + Eggs,Bread + Rice,0.175,1.0,4.0
+Cookies + Eggs,Bread + Rice + Tea,0.175,1.0,5.0
+Cookies + Eggs,Bread + Tea,0.175,1.0,2.5
+Cookies + Eggs,Rice,0.175,1.0,4.0
+Cookies + Eggs,Rice + Tea,0.175,1.0,5.0
+Cookies + Eggs,Tea,0.175,1.0,1.25
+Cookies + Eggs + Rice,Bread,0.175,1.0,2.0
+Cookies + Eggs + Rice,Bread + Tea,0.175,1.0,2.5
+Cookies + Eggs + Rice,Tea,0.175,1.0,1.25
+Cookies + Eggs + Rice + Tea,Bread,0.175,1.0,2.0
+Cookies + Eggs + Tea,Bread,0.175,1.0,2.0
+Cookies + Eggs + Tea,Bread + Rice,0.175,1.0,4.0
+Cookies + Eggs + Tea,Rice,0.175,1.0,4.0
+Cookies + Milk,Coffee,0.175,0.7,2.8
+Cookies + Milk,Coffee + Tea,0.175,0.7,3.4999999999999996
+Cookies + Milk,Tea,0.25,1.0,1.25
+Cookies + Milk + Tea,Coffee,0.175,0.7,2.8
+Cookies + Rice,Bread,0.175,1.0,2.0
+Cookies + Rice,Bread + Eggs,0.175,1.0,5.0
+Cookies + Rice,Bread + Eggs + Tea,0.175,1.0,5.0
+Cookies + Rice,Bread + Tea,0.175,1.0,2.5
+Cookies + Rice,Eggs,0.175,1.0,5.0
+Cookies + Rice,Eggs + Tea,0.175,1.0,5.0
+Cookies + Rice,Tea,0.175,1.0,1.25
+Cookies + Rice + Tea,Bread,0.175,1.0,2.0
+Cookies + Rice + Tea,Bread + Eggs,0.175,1.0,5.0
+Cookies + Rice + Tea,Eggs,0.175,1.0,5.0
+Eggs,Bread,0.2,1.0,2.0
+Eggs,Bread + Cookies,0.175,0.875,2.5
+Eggs,Bread + Cookies + Rice,0.175,0.875,5.0
+Eggs,Bread + Cookies + Rice + Tea,0.175,0.875,5.0
+Eggs,Bread + Cookies + Tea,0.175,0.875,2.5
+Eggs,Bread + Rice,0.2,1.0,4.0
+Eggs,Bread + Rice + Tea,0.2,1.0,5.0
+Eggs,Bread + Tea,0.2,1.0,2.5
+Eggs,Cookies,0.175,0.875,1.25
+Eggs,Cookies + Rice,0.175,0.875,5.0
+Eggs,Cookies + Rice + Tea,0.175,0.875,5.0
+Eggs,Cookies + Tea,0.175,0.875,1.25
+Eggs,Rice,0.2,1.0,4.0
+Eggs,Rice + Tea,0.2,1.0,5.0
+Eggs,Tea,0.2,1.0,1.25
+Eggs + Rice,Bread,0.2,1.0,2.0
+Eggs + Rice,Bread + Cookies,0.175,0.875,2.5
+Eggs + Rice,Bread + Cookies + Tea,0.175,0.875,2.5
+Eggs + Rice,Bread + Tea,0.2,1.0,2.5
+Eggs + Rice,Cookies,0.175,0.875,1.25
+Eggs + Rice,Cookies + Tea,0.175,0.875,1.25
+Eggs + Rice,Tea,0.2,1.0,1.25
+Eggs + Rice + Tea,Bread,0.2,1.0,2.0
+Eggs + Rice + Tea,Bread + Cookies,0.175,0.875,2.5
+Eggs + Rice + Tea,Cookies,0.175,0.875,1.25
+Eggs + Tea,Bread,0.2,1.0,2.0
+Eggs + Tea,Bread + Cookies,0.175,0.875,2.5
+Eggs + Tea,Bread + Cookies + Rice,0.175,0.875,5.0
+Eggs + Tea,Bread + Rice,0.2,1.0,4.0
+Eggs + Tea,Cookies,0.175,0.875,1.25
+Eggs + Tea,Cookies + Rice,0.175,0.875,5.0
+Eggs + Tea,Rice,0.2,1.0,4.0
+Milk,Coffee,0.25,0.7692307692307693,3.076923076923077
+Milk,Coffee + Tea,0.2,0.6153846153846154,3.076923076923077
+Milk,Cookies,0.25,0.7692307692307693,1.098901098901099
+Milk,Cookies + Tea,0.25,0.7692307692307693,1.098901098901099
+Milk,Tea,0.275,0.8461538461538461,1.0576923076923077
+Milk + Tea,Coffee,0.2,0.7272727272727273,2.909090909090909
+Milk + Tea,Coffee + Cookies,0.175,0.6363636363636364,3.6363636363636367
+Milk + Tea,Cookies,0.25,0.9090909090909091,1.2987012987012987
+Rice,Bread,0.25,1.0,2.0
+Rice,Bread + Butter,0.175,0.7,2.0
+Rice,Bread + Cookies,0.175,0.7,2.0
+Rice,Bread + Cookies + Eggs,0.175,0.7,4.0
+Rice,Bread + Cookies + Eggs + Tea,0.175,0.7,4.0
+Rice,Bread + Cookies + Tea,0.175,0.7,2.0
+Rice,Bread + Eggs,0.2,0.8,4.0
+Rice,Bread + Eggs + Tea,0.2,0.8,4.0
+Rice,Bread + Tea,0.2,0.8,2.0
+Rice,Butter,0.175,0.7,2.0
+Rice,Cookies,0.175,0.7,1.0
+Rice,Cookies + Eggs,0.175,0.7,4.0
+Rice,Cookies + Eggs + Tea,0.175,0.7,4.0
+Rice,Cookies + Tea,0.175,0.7,1.0
+Rice,Eggs,0.2,0.8,4.0
+Rice,Eggs + Tea,0.2,0.8,4.0
+Rice,Tea,0.2,0.8,1.0
+Rice + Tea,Bread,0.2,1.0,2.0
+Rice + Tea,Bread + Cookies,0.175,0.875,2.5
+Rice + Tea,Bread + Cookies + Eggs,0.175,0.875,5.0
+Rice + Tea,Bread + Eggs,0.2,1.0,5.0
+Rice + Tea,Cookies,0.175,0.875,1.25
+Rice + Tea,Cookies + Eggs,0.175,0.875,5.0
+Rice + Tea,Eggs,0.2,1.0,5.0
+Tea,Cookies,0.7,0.875,1.25

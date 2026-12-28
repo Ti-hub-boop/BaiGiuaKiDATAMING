@@ -1,0 +1,11 @@
+HTTT – FIT4112 – K18
+Mở BaoCao_HTTT.pdf để đọc báo cáo. Dùng HTTT_Shop.pdf để thuyết trình 7 trang.
+Notebook tích hợp là HTTT.ipynb. Mã và kết quả theo luật ở Shop/. Dữ liệu ở data/.
+CoSo.pptx, CoSo.ipynb, CoSo.md, Notebook.html và DEMO.md lưu phần phân tích ban đầu.
+
+Mở PowerShell trong thư mục này với Python 3.12
+python -m pip install -r requirements.txt
+python run_all.py
+python -m streamlit run dashboard.py
+
+Khi demo chọn lần lượt nhóm 1 và nhóm 4. Hai nhóm chi giống nhau nhưng lần mua cuối cách nhau 134 ngày. So sánh sản phẩm và gợi ý. Chuyển sang nhóm 3 để giải thích vì sao ưu tiên thử nghiệm ở nhóm chi cao.
